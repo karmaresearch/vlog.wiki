@@ -1,0 +1,1 @@
+Recently, we have extended VLog with a column-oriented implementation of the _skolem_ and the _restricted chase_, two variants of a sound and complete algorithm used for model construction over theories of existential rules.

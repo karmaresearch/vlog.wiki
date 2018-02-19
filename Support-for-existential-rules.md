@@ -1,3 +1,0 @@
-# Existential rules
-
-TODO
