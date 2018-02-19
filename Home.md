@@ -1,14 +1,10 @@
 # VLog
 
-VLog is an experimental Datalog engine, which combines a column-based memory layout with novel optimization methods that avoid redundant inferences at runtime, resulting in high efficiency in terms of memory usage and speed. For further information see the <a href="wiki/Introduction">VLog online documentation</a>.
-
-## Download
-
-VLog can be downloaded from <a href="https://github.com/karmaresearch/vlog.git">its github repository</a>.
+VLog is a Datalog engine which combines a column-based memory layout with novel optimization methods that avoid redundant inferences at runtime, resulting in high efficiency in terms of memory usage and speed. For further information see the <a href="wiki/Introduction">VLog online documentation</a>.
 
 ## Publications
 
-Below is a list of publications concerning VLog, in one way or another.
+Below is a list of publications concerning VLog. If you need to cite our work, please cite the AAAI publication.
 
 Varsha Ravichandra Mouli, Unmesh Joshi, Ceriel Jacobs, and Jacopo Urbani.
  Predicting the cost of online reasoning on knowledge graphs: Some
