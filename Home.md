@@ -1,6 +1,20 @@
 # VLog
 
-VLog is a Datalog engine which combines a column-based memory layout with novel optimization methods that avoid redundant inferences at runtime, resulting in high efficiency in terms of memory usage and speed. For further information see the <a href="wiki/Introduction">VLog online documentation</a>.
+VLog is a Datalog engine which combines a column-based memory layout with novel optimization methods that avoid redundant inferences at runtime, resulting in high efficiency in terms of memory usage and speed. Compared to traditional row stores, column-based approaches have shown superior performance on analytical workloads,
+but are deployed mostly in relational DBMSs, see for instance <a href="https://www.monetdb.org">MonetDB</a>.
+For VLog, the vertical storage leads to high memory efficiency and competitive runtimes, but also requires specific implementation strategies and data structures.
+
+## Main features
+
+TODO
+
+VLog is "work in progress". 
+Currently, we are contemplating and/or implementing
+- a Java API
+- parallelism, both intra-rule and inter-rule
+- add support for EGD rules
+- improving heuristics for on-the-fly reasoning in query-answering, whether to use top-down or bottom-up
+- actually write some documentation
 
 ## Publications
 
