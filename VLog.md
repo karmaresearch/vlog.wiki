@@ -1,20 +1,13 @@
-# VLog
-
 VLog is a Datalog engine which combines a column-based memory layout with novel optimization methods that avoid redundant inferences at runtime, resulting in high efficiency in terms of memory usage and speed. Compared to traditional row stores, column-based approaches have shown superior performance on analytical workloads,
 but are deployed mostly in relational DBMSs, see for instance <a href="https://www.monetdb.org">MonetDB</a>.
 For VLog, the vertical storage leads to high memory efficiency and competitive runtimes, but also requires specific implementation strategies and data structures.
 
 ## Main features
 
-TODO
-
-VLog is "work in progress". 
-Currently, we are contemplating and/or implementing
-- a Java API
-- parallelism, both intra-rule and inter-rule
-- add support for EGD rules
-- improving heuristics for on-the-fly reasoning in query-answering, whether to use top-down or bottom-up
-- actually write some documentation
+- The engine has a small memory footprint, which allows the materialisation of large databases using commodity hardware
+- the engine can interface with different data sources, like relational databases, CSV, etc.
+- It contains an experimental implementation of a parallel evaluation of the rules.
+- It supports the execution of existential rules ([click here for more info](https://github.com/karmaresearch/vlog/wiki/Existential-rules))
 
 ## Publications
 
@@ -41,7 +34,6 @@ Jacopo Urbani, Ceriel J.H. Jacobs, and Markus Krötzsch.
  VLog: A column-oriented datalog system for large knowledge graphs.
  In <em>5th International Semantic Web Conference 2016 - Posters and
   Demos (ISWC2016P&amp;D)</em>, Kobe, Japan, 2016.
-
 
 
 
