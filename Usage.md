@@ -1,1 +1,33 @@
-TODO
+We illustrate the functioning of VLog with two examples. In the first, we show how we can compute the materialization of a small RDF knowledge base (LUBM). In the second, we illustrate how we can query a relational database available as a set of CSV files.
+
+If you want to run these examples, you can either use the compiled binaries or the Docker image. In the second case, the input data that we use is already available in /data.
+
+## Materializing a RDF knowledge base
+
+We would like to materialize a RDF knowledge base (KB) using some example rules. Let us assume the KB is stored in a number of files with the N-Triples format. The first operation we need to do is to create a database from the collection of files. We do this by loading the KB into a different format that can be queried efficiently by VLog. For this end, we launch the command:
+
+```
+./vlog load -i /data/lubm_1/ntriples -o /data/lubm_1/kb
+```
+
+(notice that this is the path where the example data is stored in the Docker image). After the computation is terminated, VLog has created a copy of the database at "/data/lubm_1/kb".
+
+Now we need to instruct VLog to see the data inside the KB as a collection of facts with a given predicate. To this end, we must create a small file, which we call "edb.conf" which contains all these settings. In our case, we add the following lines:
+
+```
+EDB0_predname=TE
+EDB0_type=Trident
+EDB0_param0=/data/lubm_1/kb
+```
+
+These lines instruct VLog to map the content of the KB as facts with predicate "TE". These facts will have three arguments, that are, the subject, predicate, object of the triples.
+
+Now, we must create a file with the list of rules to execute. For now, let's say we want to execute two simple rules:
+
+```
+TI(A,B,C) :- TE(A,B,C)
+isA(A,B) :- TI(A,rdf:type,B)
+subClassOf(A,B) :- TI(A,rdfs:subClassOf,B)
+isA(A,C) :- isA(A,B),subClassOf(B,C) 
+```
+
