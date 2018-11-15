@@ -22,6 +22,10 @@ To initialise a Trident database from a N-Triples format file, one must run the 
 ```
  After the computation is terminated, VLog has created a new folder at given a copy of the database at given [path_to_new_database_dir] location, where the content of the database containing facts from [path_to_N-Triples_file] has been exported.
 
+## Example
+todo
+
+
 **.conf** file content, for a Trident database:
 ```
 EDB0_predname=[predicate_name]
@@ -68,7 +72,7 @@ Predicate _R_ is associated to the tuples of terms written in the zipped N-Tripl
  ```
 <tarantino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <director> .
 ```
-The resulting facts loaded from data source **EDB2** are: _R(<tarantino>, <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>, <director>)_.
+The resulting facts loaded from data source **EDB2** are: _R(`<`tarantino`>`, `<`http://www.w3.org/1999/02/22-rdf-syntax-ns#type `>`, `<`director`>`)_.
 
-Predicate _Triple_ is associated to the ternary facts stored in the Trident database found in directory **/data/trident_dbs/t_db**.
+Data source **EDB2** associates predicate _Triple_ to the tuples stored in the Trident database found in directory **/data/trident_dbs/t_db**.
 
