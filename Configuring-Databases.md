@@ -50,16 +50,25 @@ EDB3_predname=Triple
 EDB3_type=INMEMORY
 EDB3_param0=/data/trident_dbs/t_db
 ```
-As you can see, predicate P is associated to the tuples of terms written in the CSV file located at **/data/edb_files/p_csv_file.csv** :
+As you can see, predicate _P_ is associated to the tuples of terms written in the CSV file located at **/data/edb_files/p_csv_file.csv** :
  ```
 c1, c2, c3
 c4, c5, c6
 ```
 The resulting facts loaded from data source **EDB0** are: _P(c1, c2, c3), P(c4, c5, c6)_.
 
-Predicate Q is associated to the tuples of terms written in the zipped CSV file located at **/data/edb_files/q_zipped_csv_file.csv.gzip** :
+Predicate _Q_ is associated to the tuples of terms written in the zipped CSV file located at **/data/edb_files/q_zipped_csv_file.csv.gzip** :**/data/edb_files/q_zipped_csv_file.csv.gzip** :
  ```
 c7, c8
 c9, c10
 ```
 The resulting facts loaded from data source **EDB1** are: _Q(c7, c8), Q(c9, c10)_.
+
+Predicate _R_ is associated to the tuples of terms written in the zipped N-Triples file located at **/data/edb_files/r_nt_file.nt.gzip** :
+ ```
+<tarantino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <director> .
+```
+The resulting facts loaded from data source **EDB2** are: _R(<tarantino>, <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>, <director>)_.
+
+Predicate _Triple_ is associated to the ternary facts stored in the Trident database found in directory **/data/trident_dbs/t_db**.
+
