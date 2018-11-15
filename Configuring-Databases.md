@@ -20,7 +20,7 @@ To initialise a Trident database from a N-Triples format file, one must run the 
 ```
 ./vlog load -i [path_to_N-Triples_file] -o [path_to_new_database_dir]
 ```
- After the computation is terminated, VLog has created a copy of the database at given [path_to_new_database_dir].
+ After the computation is terminated, VLog has created a new folder at given a copy of the database at given [path_to_new_database_dir] location, where the content of the database containing facts from [path_to_N-Triples_file] has been exported.
 
 **.conf** file content, for a Trident database:
 ```
