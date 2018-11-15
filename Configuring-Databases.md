@@ -11,7 +11,7 @@ VLog supports file datasources of type **.csv**, as well as the RDF format N-Tri
 Each such file _i_ must be configured using the following setting:
 ```
 EDB[i]_predname=[predicate_name]
-EDB[i]_type=**INMEMORY**
+EDB[i]_type=INMEMORY
 EDB[i]_param0=[path_to_file_parent_dir]
 EDB[i]_param1=[file_name_without_extension]
 ```
@@ -25,6 +25,6 @@ To initialise a Trident database from a N-Triples format file, one must run the 
 **.conf** file content, for a Trident database:
 ```
 EDB0_predname=[predicate_name]
-EDB0_type=**Trident**
+EDB0_type=Trident
 EDB0_param0=[path_to_trident_database]
 ```
