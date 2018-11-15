@@ -8,20 +8,19 @@ EDB1_predname=Q
 
 # In memory database, loaded from file
 VLog supports file datasources of type **.csv**, as well as the RDF format N-Triples (**.nt**). Files can also be zipped, with **.gzip** extension. The facts from given file will be dictionary-encoded and stored in memory.
-Each such file must be configured using the following setting:
+Each such file _i_ must be configured using the following setting:
 ```
-EDB0_predname=[predicate_name]
-EDB0_type=INMEMORY
-EDB0_param0=[path_to_file_parent_dir]
-EDB0_param1=[file_name_without_extension]
+EDB[i]_predname=[predicate_name]
+EDB[i]_type=INMEMORY
+EDB[i]_param0=[path_to_file_parent_dir]
+EDB[i]_param1=[file_name_without_extension]
 ```
 # Trident database
-After the computation is terminated, VLog has created a copy of the database at "/data/lubm_1/kb".
-
+To initialise a Trident database from a N-Triples format file, one must run the following command:
 ```
-./vlog load -i /data/lubm_1/ntriples -o /data/lubm_1/kb
+./vlog load -i [path_to_N-Triples_file] -o [path_to_new_database_dir]
 ```
- After the computation is terminated, VLog has created a copy of the database at "/data/lubm_1/kb".
+ After the computation is terminated, VLog has created a copy of the database at given [path_to_new_database_dir].
 
 **.conf** file content, for a Trident database:
 ```
