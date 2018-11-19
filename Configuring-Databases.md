@@ -16,7 +16,8 @@ EDB[i]_param0=[path_to_file_parent_dir]
 EDB[i]_param1=[file_name_without_extension]
 ```
 # Trident database
-To initialise a Trident database from a [N-Triples](https://www.w3.org/TR/n-triples/) format file, one must run the following command:
+[Trident](https://github.com/karmaresearch/trident) is a highly-efficient in-house [RDF](https://www.w3.org/RDF/) storage, that is embedded into VLog. 
+To initialise a Trident database from an [N-Triples](https://www.w3.org/TR/n-triples/) format file, one must run the following command:
 ```
 ./vlog load -i [path_to_N-Triples_file_without_extension] -o [path_to_new_database_dir]
 ```
