@@ -33,7 +33,7 @@ EDB0_param0=[path_to_trident_database]
 todo
 
 
-# Remote SQL query database
+# Remote SPARQL query database
 Vlog can integrate into its database answers to an SQL query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
  ```
 EDB[i]_predname=[predicate_name]
