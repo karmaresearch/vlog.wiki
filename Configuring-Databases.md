@@ -32,6 +32,20 @@ EDB0_predname=[predicate_name]
 EDB0_type=Trident
 EDB0_param0=[path_to_trident_database]
 ```
+
+# Remote SQL query database
+Vlog can integrate into its database answers to an SQL query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
+ ```
+EDB[i]_predname=[predicate_name]
+EDB[i]_type=SPARQL
+EDB[i]_param0=[URL_of_remote_endpoint]
+EDB[i]_param1=[comma_separated_list_of_answer_variables]
+EDB[i]_param2=[SPARQL_query_body]
+```
+
+## Example
+todo
+
 # Examples
 The following lines of a **.conf** file configure four EDB predicates: P, Q, R and Triple.
 ```
