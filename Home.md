@@ -13,6 +13,8 @@ Its main features are:
 
 We provide two small tutorials to illustrate how the system can be used. [Click here for more info.](https://github.com/karmaresearch/vlog/wiki/Usage)
 
+We also provide a [detailed documentation](https://github.com/karmaresearch/vlog/wiki/Configuring-Databases) of how various databases can be configured.
+
 ## Publications
 
 Below is a list of publications concerning VLog. If you need to cite our work, please cite the AAAI publication.
