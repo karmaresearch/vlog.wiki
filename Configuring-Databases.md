@@ -17,11 +17,11 @@ EDB[i]_param1=[file_name_without_extension]
 ```
 # Trident database
 [Trident](https://github.com/karmaresearch/trident) is a highly-efficient in-house [RDF](https://www.w3.org/RDF/) storage, that is embedded into VLog. 
-To initialise a Trident database from an [N-Triples](https://www.w3.org/TR/n-triples/) format file, one must run the following command:
+To initialise a Trident database from an (gzipped) [N-Triples](https://www.w3.org/TR/n-triples/) format file, one must run the following command:
 ```
 ./vlog load -i [path_to_N-Triples_file_without_extension] -o [path_to_new_database_dir]
 ```
- After the computation is terminated, VLog has created a new folder at given a copy of the database at given [path_to_new_database_dir] location, where the content of the database containing facts from [path_to_N-Triples_file] has been exported.
+ After the computation is terminated, VLog has created a new folder at given a copy of the database at given [path_to_new_database_dir] location, where the content of the database containing term triples from [path_to_N-Triples_file_without_extension] has been exported. 
 
 **.conf** file content, for a Trident database:
 ```
@@ -35,7 +35,7 @@ Assume the following command was executed
 ```
 ./vlog load -i /path/to/ntriple_facts_file -o path/to/trident/db
 ```
-in order to generate a Trident database initialised with the content of N-Triples file ntriple_facts_file.nt. Provided _path/to/trident_ directory exists, _db_ directory will be created by the command, where all database files will be exported.
+in order to generate a Trident database initialised with the content of N-Triples file ntriple_facts_file.nt.gz. The unzipped file (ntriple_facts_file.nt) can also be provided. If _path/to/trident_ directory exists, _db_ directory will be created by the command, where all database files will be exported.
 
 Now, we will associate all the term tuples in the database to predicate _TripleEDB_:
 ```
