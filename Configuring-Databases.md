@@ -34,7 +34,7 @@ todo
 
 
 # Remote SPARQL query database
-Vlog can integrate into its database answers to an SQL query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
+Vlog can integrate into its database answers to a SPARQL query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
  ```
 EDB[i]_predname=[predicate_name]
 EDB[i]_type=SPARQL
