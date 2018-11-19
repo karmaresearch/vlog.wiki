@@ -24,13 +24,24 @@ To initialise a Trident database from a [N-Triples](https://www.w3.org/TR/n-trip
 
 **.conf** file content, for a Trident database:
 ```
-EDB0_predname=[predicate_name]
-EDB0_type=Trident
-EDB0_param0=[path_to_trident_database]
+EDB[i]_predname=[predicate_name]
+EDB[i]_type=Trident
+EDB[i]_param0=[path_to_trident_database]
 ```
 
 ## Example
-todo
+Assume the following command was executed 
+```
+./vlog load -i /path/to/ntriple_facts_file -o path/to/trident/db
+```
+in order to generate a Trident database initialised with the content of N-Triples file ntriple_facts_file.nt. Provided _path/to/trident_ directory exists, _db_ directory will be created by the command, where all database files will be exported.
+
+Now, we will associate all the term tuples in the database to predicate _TripleEDB_:
+```
+EDB0_predname=TripleEDB
+EDB0_type=Trident
+EDB0_param0=path/to/trident/db
+```
 
 
 # Remote SPARQL query database
