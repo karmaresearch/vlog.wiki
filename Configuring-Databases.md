@@ -42,9 +42,24 @@ EDB[i]_param0=[URL_of_remote_endpoint]
 EDB[i]_param1=[comma_separated_list_of_answer_variables]
 EDB[i]_param2=[SPARQL_query_body]
 ```
+The SPARQL_query_body is the content of the _WHERE_ clause in the SPARQL query.
 
 ## Example
-todo
+The example below confirgures binary predicate _parentSameChild_ to the [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) SPARQL query answers to the query
+ ```
+SELECT ?mother ?father
+WHERE
+  { ?child wdt:P25 ?mother .
+    ?child wdt:P22 ?father }
+ ```
+which computes all mother-father pairs of parents of the same child. See Wikidata [Property:P22 (father)](https://www.wikidata.org/wiki/Property:P22) and [Property:P25 (mother)](https://www.wikidata.org/wiki/Property:P25) properties.
+ ```
+EDB0_predname=parentSameChild
+EDB0_type=SPARQL
+EDB0_param0=http://query.wikidata.org/sparql
+EDB0_param1=mother,father
+EDB0_param2=?child wdt:P25 ?mother . ?child wdt:P22 ?father .
+ ```
 
 # Examples
 The following lines of a **.conf** file configure four EDB predicates: P, Q, R and Triple.
