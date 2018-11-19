@@ -16,7 +16,7 @@ EDB[i]_param0=[path_to_file_parent_dir]
 EDB[i]_param1=[file_name_without_extension]
 ```
 # Trident database
-To initialise a Trident database from a N-Triples format file, one must run the following command:
+To initialise a Trident database from a [N-Triples](https://www.w3.org/TR/n-triples/) format file, one must run the following command:
 ```
 ./vlog load -i [path_to_N-Triples_file_without_extension] -o [path_to_new_database_dir]
 ```
@@ -34,7 +34,7 @@ todo
 
 
 # Remote SPARQL query database
-Vlog can integrate into its database answers to a SPARQL query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
+Vlog can integrate into its database answers to a [SPARQL](https://www.w3.org/TR/rdf-sparql-query/) query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
  ```
 EDB[i]_predname=[predicate_name]
 EDB[i]_type=SPARQL
