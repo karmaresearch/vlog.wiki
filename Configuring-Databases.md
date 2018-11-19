@@ -55,7 +55,7 @@ EDB[i]_param1=[comma_separated_list_of_answer_variables]
 EDB[i]_param2=[SPARQL_query_body]
 ```
 The SPARQL_query_body is the content of the _WHERE_ clause in the SPARQL query.
-
+Notice that the same variable name can occur only once in [comma_separated_list_of_answer_variables].
 ## Example
 The example below confirgures binary predicate _parentSameChild_ to the [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) SPARQL query answers to the query
  ```
