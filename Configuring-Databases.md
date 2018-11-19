@@ -22,16 +22,16 @@ To initialise a Trident database from a N-Triples format file, one must run the 
 ```
  After the computation is terminated, VLog has created a new folder at given a copy of the database at given [path_to_new_database_dir] location, where the content of the database containing facts from [path_to_N-Triples_file] has been exported.
 
-## Example
-todo
-
-
 **.conf** file content, for a Trident database:
 ```
 EDB0_predname=[predicate_name]
 EDB0_type=Trident
 EDB0_param0=[path_to_trident_database]
 ```
+
+## Example
+todo
+
 
 # Remote SQL query database
 Vlog can integrate into its database answers to an SQL query on a remote endpoint. Each such answer will be associated to an EDB predicate, as configured below.
