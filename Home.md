@@ -7,13 +7,13 @@ Its main features are:
 - The engine has a small memory footprint, which allows the materialisation of large databases using commodity hardware
 - the engine can interface with different data sources, like relational databases, CSV, etc.
 - It contains an experimental implementation of a parallel evaluation of the rules.
-- It supports the execution of existential rules ([click here for more info](https://github.com/karmaresearch/vlog/wiki/Existential-rules))
+- It supports the execution of **existential rules **([click here for more info](https://github.com/karmaresearch/vlog/wiki/Existential-rules))
 
 ## Usage
 
 We provide two small tutorials to illustrate how the system can be used. [Click here for more info.](https://github.com/karmaresearch/vlog/wiki/Usage)
 
-We also provide a [detailed documentation](https://github.com/karmaresearch/vlog/wiki/Configuring-Databases) of how various databases can be configured.
+We also provide a [detailed documentation](https://github.com/karmaresearch/vlog/wiki/Configuring-Databases) of how **various databases** can be configured.
 
 ## Publications
 
