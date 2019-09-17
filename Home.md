@@ -4,10 +4,11 @@ For VLog, the vertical storage leads to high memory efficiency and competitive r
 
 Its main features are:
 
-- The engine has a small memory footprint, which allows the materialisation of large databases using commodity hardware
-- the engine can interface with different data sources, like relational databases, CSV, etc.
-- It contains an experimental implementation of a parallel evaluation of the rules.
-- It supports the execution of **existential rules** ([click here for more info](https://github.com/karmaresearch/vlog/wiki/Existential-rules))
+- **Small memory footprint**, which allows the materialisation of large databases using commodity hardware
+- Interfaces to **a variety of data sources**, such as relational databases, CSV, SPARQL endpoints, etc.
+- Reasoning with **existential rules** (a.k.a. tuple-generating dependencies); [more info](https://github.com/karmaresearch/vlog/wiki/Existential-rules)
+- **Java integration** via the [VLog4j project](https://github.com/knowsys/vlog4j), which also adds further import formats (RDF, OWL, Graal) and a convenient knowledge-base syntax
+- Experimental implementation of a parallel evaluation of the rules
 
 ## Usage
 
