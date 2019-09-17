@@ -1,4 +1,6 @@
-We illustrate the functioning of VLog with two examples. In the first, we show how we can compute the materialization of a small RDF knowledge base (LUBM). In the second, we illustrate how we can query a relational database available as a set of CSV files.
+This page explains the use of VLog as a stand-alone command-line client. VLog can also be used from Java through the [VLog4j](https://github.com/knowsys/vlog4j) project.
+
+We illustrate the functionality of VLog with two examples. In the first, we show how we can compute the materialization of a small RDF knowledge base (LUBM). In the second, we illustrate how we can query a relational database available as a set of CSV files.
 
 If you want to run these examples, you can either use the compiled binaries or the Docker image. In the second case, the input data that we use is already available in /data.
 
