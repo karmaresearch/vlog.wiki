@@ -1,4 +1,4 @@
-This page explains the use of VLog as a stand-alone command-line client. VLog can also be used from Java through the [VLog4j](https://github.com/knowsys/vlog4j) project.
+This page explains the use of VLog as a stand-alone command-line client. VLog can also be used from Java through the [Rulewerk](https://github.com/knowsys/rulewerk) project.
 
 We illustrate the functionality of VLog with two examples. In the first, we show how we can compute the materialization of a small RDF knowledge base (LUBM). In the second, we illustrate how we can query a relational database available as a set of CSV files.
 
