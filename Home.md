@@ -7,7 +7,7 @@ Its main features are:
 - **Small memory footprint**, which allows the materialisation of large databases using commodity hardware
 - Interfaces to **a variety of data sources**, such as relational databases, CSV, SPARQL endpoints, etc.
 - Reasoning with **existential rules** (a.k.a. tuple-generating dependencies); [more info](https://github.com/karmaresearch/vlog/wiki/Existential-rules)
-- **Java integration** via the [VLog4j project](https://github.com/knowsys/vlog4j), which also adds further import formats (RDF, OWL, Graal) and a convenient knowledge-base syntax
+- **Java integration** via the [Rulewerk project](https://github.com/knowsys/rulewerk) (formerly: VLog4j), which also adds further import formats (RDF, OWL, Graal) and a convenient knowledge-base syntax
 - Experimental implementation of a parallel evaluation of the rules
 
 ## Usage
