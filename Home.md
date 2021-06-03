@@ -20,7 +20,7 @@ We also provide a [detailed documentation](https://github.com/karmaresearch/vlog
 
 The main publication on VLog is:
 
-* Jacopo Urbani, Ceriel J.H. Jacobs, Markus Krötzsch: **<a href="https://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/view/12341">Column-oriented Datalog materialization for large knowledge graphs.</a>** In Dale Schuurmans, Michael P. Wellman, eds., _Proceedings of the 30th AAAI Conference on Artificial Intelligence_, 258-264, 2016. AAAI Press. <a href="https://iccl.inf.tu-dresden.de/web/Inproceedings3063/en">PDF + bibtex</a>
+* Jacopo Urbani, Ceriel J.H. Jacobs, Markus Krötzsch: **<a href="https://iccl.inf.tu-dresden.de/web/Inproceedings3063/en">Column-oriented Datalog materialization for large knowledge graphs.</a>** In Dale Schuurmans, Michael P. Wellman, eds., _Proceedings of the 30th AAAI Conference on Artificial Intelligence_, 258-264, 2016. AAAI Press. <a href="https://iccl.inf.tu-dresden.de/web/Inproceedings3063/en">PDF + bibtex</a>
 
 The following publications cover specific topics:
 
