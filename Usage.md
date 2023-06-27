@@ -4,6 +4,8 @@ We illustrate the functionality of VLog with two examples. In the first, we show
 
 If you want to run these examples, you can either use the compiled binaries or the Docker image. In the second case, the input data that we use is already available in /data.
 
+When you are using the Docker image, switch to the folder `/app/vlog/build` to be able to use `./vlog`.
+
 # Materializing a RDF knowledge base
 
 We would like to materialize a RDF knowledge base (KB) using some example rules. Let us assume the KB is stored in a number of files with the N-Triples format. The first operation we need to do is to create a database from the collection of files. We do this by loading the KB into a different format that can be queried efficiently by VLog. For this end, we launch the command:
